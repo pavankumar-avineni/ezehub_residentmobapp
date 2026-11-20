@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "EzeHub Resident",
+    "slug": "ezehub-resident",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0D0D"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ezehub.resident"
+    },
+    "android": {
+      "package": "com.ezehub.resident",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D0D0D"
+      }
+    },
+    "scheme": "ezehub-resident",
+    "plugins": [
+      "expo-secure-store",
+      ["expo-image-picker", { "photosPermission": "Allow EzeHub to access your photos for document uploads." }],
+      "expo-asset",
+      ["expo-font", { "fonts": ["./assets/fonts/Ionicons.ttf"] }]
+    ]
+  }
+}
